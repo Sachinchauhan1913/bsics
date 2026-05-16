@@ -1,3 +1,3 @@
 const add = 2
 
-let sum = 2
+let sum = 4
